@@ -5,7 +5,7 @@
 **Stage**: 2.2 — Presentation Layer: UI/UX Wireframes
 
 ## Purpose
-Produces comprehensive wireframes, interaction flows, component specifications, and accessibility requirements for the presentation layer. Defines screen layouts, navigation patterns, state transitions, component library, design tokens, and usability criteria — all technology-agnostic.
+Produces a technology-specific Presentation Layer and UI/UX Wireframes design artefact (information architecture, user flows, fidelity ladder, design tokens, component library and states, WCAG 2.2 AA accessibility, responsive strategy, performance budget, internationalisation, heuristic evaluation, handoff spec, failure catalogue, exit gate). Use when the user types /presentation-layer-ui-ux-wireframes or asks for UI/UX design, wireframes, a design system, accessibility design, front-end performance budget or a design handoff specification.
 
 ## When to Use
 - "UI wireframes"

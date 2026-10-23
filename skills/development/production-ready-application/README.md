@@ -5,7 +5,7 @@
 **Stage**: 3.4.iv — Production-Ready Application
 
 ## Purpose
-Completes the full feature set to production readiness: all requirements implemented, hardened, observable, documented, and verified. Removes all provisional elements, completes edge cases, implements operational tooling, and achieves the quality bar for production deployment.
+Hardens an existing codebase into a production-ready, security-first, performance-first, SOLID-modular application by eradicating mock data, wiring every interface element to live services, retiring dead UX, applying defensive programming and OWASP ASVS controls, meeting performance budgets, and issuing an evidence-based production-readiness audit report. Use when the user types /production-ready-application or asks to make the app production-ready, remove mock data and stubs, wire up all controls, harden security and performance, or run a production-readiness audit.
 
 ## When to Use
 - "production ready"

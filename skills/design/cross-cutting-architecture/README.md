@@ -5,7 +5,7 @@
 **Stage**: 2.5 — Cross-Cutting Architecture
 
 ## Purpose
-Defines the cross-cutting concerns that span all layers: observability (logging, metrics, tracing), configuration management, error handling, transaction management, security enforcement, caching, and feature flags. Provides technology-agnostic patterns and enforcement mechanisms.
+Produces a technology-specific Cross-Cutting Architecture specification covering architecture style selection with ADR, integration topology, observability by design, SLI/SLO and error budgets, FMEA with graceful degradation, capacity and scalability model, zero-trust security architecture and disaster recovery tiers. Use when the user types /cross-cutting-architecture or asks for cross-cutting concerns, SLO and error budget design, FMEA, capacity sizing, resilience, observability or DR design for a system.
 
 ## When to Use
 - "cross-cutting concerns"

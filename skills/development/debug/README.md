@@ -5,7 +5,7 @@
 **Stage**: 3.7 — Debugging
 
 ## Purpose
-Provides a systematic, hypothesis-driven debugging workflow for production and development issues. Covers reproduction, isolation, root-cause analysis, fix verification, and regression prevention. Integrates with observability stack and coding standards.
+Runs a hypothesis-driven, standards-based debugging campaign on an existing codebase and records it in an audit-grade report (reproduce, isolate by bisection and delta debugging, diagnose, classify against IEEE 1044 and CWE, write the failing regression test first, fix at root cause, verify, compute bad-fix ratio). Use when the user types /debug or asks to debug defects systematically, find root causes, do forensic debugging, review model-generated code for hidden defects, or produce a debugging record with regression tests.
 
 ## When to Use
 - "debug"

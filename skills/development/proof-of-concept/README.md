@@ -5,7 +5,7 @@
 **Stage**: 3.4.i — Proof of Concept (UI Wireframes)
 
 ## Purpose
-Builds a rapid feasibility validation focusing on the presentation layer wired to real contracts with provisional data. Validates that the UI/UX design is implementable, the API contracts are sound, and the core user journeys are achievable — before committing to full backend implementation.
+Produces a technology-specific navigable wireframe shell for a proof of concept (user journeys, information architecture, page templates, per-screen wireframes with states, navigation map, security/performance/accessibility annotations, unaided stakeholder walkthrough script, traceability and exit-test checklist) from the project documents. Use when the user types /proof-of-concept or asks for a PoC, clickable wireframes, a navigable UI shell, primary user journeys or a stakeholder walkthrough to validate layout and information hierarchy.
 
 ## When to Use
 - "proof of concept"

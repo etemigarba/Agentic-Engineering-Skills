@@ -5,7 +5,7 @@
 **Stage**: 4.1 — Validation
 
 ## Purpose
-Answers "Are we building the right thing?" Validates that the implemented system satisfies the stakeholder needs and requirements as documented in the Requirements Specification. Includes stakeholder reviews, acceptance testing, usability validation, and requirements traceability verification.
+Performs independent software validation ("are we building the right system?") across six dimensions (functional, operational, usability, security, business-outcome, stakeholder sign-off) and produces an evidence-based Validation Report with traceability matrix, defect and exception register, Go/Conditional Go/No-Go recommendation and sign-off sheet. Use when the user types /validation or asks for validation, fitness-for-purpose assessment, user acceptance validation, business-outcome or benefits validation, or a release sign-off pack.
 
 ## When to Use
 - "validation"

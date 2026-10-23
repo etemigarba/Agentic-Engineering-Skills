@@ -5,7 +5,7 @@
 **Stage**: 2.3 — Logic, Algorithms, Workflows, and Data Structures
 
 ## Purpose
-Designs the computational core: algorithm selection with complexity analysis, workflow orchestration patterns, and data structure design. Produces technology-agnostic specifications with formal complexity bounds, invariants, and traceability to functional requirements.
+Writes the design artefact "Logic: Algorithms, Workflows and Data Structures" for the system described in the project's project_documents folder, saving it to project_documents/design/algorithms_workflows_and_data_structures.md. Covers domain model and bounded contexts, BPMN workflow modelling, core-entity state machines, algorithm selection with a Big-O complexity budget, data structure selection, the concurrency model with a contested-resource race, transaction and saga design, error taxonomy and resilience, and layered validation mapped to OWASP Top Ten and ASVS, with numbered equations, tables and figures. Technology-specific (the approved stack is in idea.md) and case-agnostic. Use whenever the user asks for algorithm and workflow design, a state machine or transition table, a complexity budget, a saga or concurrency model, or this design artefact, even if they do not name the skill.
 
 ## When to Use
 - "algorithm design"

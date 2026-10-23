@@ -5,7 +5,7 @@
 **Stage**: 6.2 — Containerisation (Preparing for Staging)
 
 ## Purpose
-Creates production-hardened container images using multi-stage builds, distroless/minimal base images, security hardening, and compliance scanning. Implements image signing, vulnerability management, and registry promotion workflows.
+Specifies how to package a built application into secure, minimal, reproducible container images and deliver them to a production-mirroring staging environment — hardened base images and non-root users, multi-stage builds, SBOM, signing and provenance, vulnerability scanning and registry admission policy, resource limits and health probes, staging deployment, environment-parity matrix and go/no-go exit checklist. Use when the user types /containerisation or asks to containerise an application, harden images, define registry admission policy, set probes and resource limits, or prepare and verify a staging deployment.
 
 ## When to Use
 - "containerisation"

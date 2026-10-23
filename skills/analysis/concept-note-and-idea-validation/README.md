@@ -5,7 +5,7 @@
 **Stage**: 1.2 — Concept Note and Idea Validation
 
 ## Purpose
-Validates product concepts against feasibility, market fit, strategic alignment, and stakeholder value. Produces a structured concept note that either greenlights progression to feasibility study or identifies fatal flaws early.
+Produces a technology-specific Concept Note and Idea Validation (value proposition, ranked assumption map, desirability-feasibility-viability triage, SWOT and Five Forces, feature comparison, evidence programme, kill-pivot-persevere criteria) from an existing statement of the problem. Use when the user types /concept-note-and-idea-validation or asks to validate an idea, write a concept note, test assumptions, run a go/no-go triage or define kill criteria, even if they do not name the document.
 
 ## When to Use
 - "concept note"

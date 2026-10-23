@@ -5,7 +5,7 @@
 **Stage**: 5.6 — Compliance to Standards
 
 ## Purpose
-Produces the compliance evidence pack demonstrating adherence to ISO/IEC, IEEE, OWASP, and regulatory standards. Maps requirements, design, implementation, testing, and verification artefacts to specific standard clauses. Generates audit-ready documentation.
+Produces an audit-ready conformance assessment of a system against the standards it has committed to — security compliance (SAST/DAST/IAST, SCA and SBOM, penetration-test governance, OWASP Top Ten and ASVS attestation), WCAG 2.2 AA accessibility, engineering standards, compatibility and interoperability, in-scope regulatory controls, ISO/IEC 25010 quality attestation, ISO/IEC/IEEE 29119 process conformance, an audit evidence pack and a non-conformance register. Use when the user types /compliance-to-standards or asks for a compliance assessment, conformance audit, accessibility or ASVS attestation, or an audit evidence pack.
 
 ## When to Use
 - "compliance"

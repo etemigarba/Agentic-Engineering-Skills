@@ -5,7 +5,7 @@
 **Stage**: 1.3 — Feasibility Study
 
 ## Purpose
-Assesses technical, economic, legal, operational, and scheduling feasibility of the proposed solution. Produces a quantified feasibility report with risk-adjusted NPV, sensitivity analysis, and go/no-go recommendation for funding.
+Produces a technology-specific Feasibility Study covering technical, economic (NPV, IRR, PI, payback, effort estimation, sensitivity), operational, legal and regulatory, and schedule (critical path, float, three-point) feasibility, ending in a weighted verdict with recorded dissent. Use when the user types /feasibility-study or asks for a feasibility assessment, business case appraisal, go/no-go funding instrument, cost-benefit analysis or critical-path schedule check for a software initiative.
 
 ## When to Use
 - "feasibility study"

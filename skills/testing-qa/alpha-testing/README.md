@@ -5,7 +5,7 @@
 **Stage**: 5.1 — Alpha Testing
 
 ## Purpose
-Conducts internal acceptance testing with real users in a controlled environment. Captures usability feedback, functional gaps, performance observations, and user satisfaction data before beta or production release.
+Plans, designs, executes and reports internal alpha testing for security-first, performance-first software (entry-gate check, environment parity and tester independence, risk-based scoping, black-box and white-box test design including MC/DC and mutation testing, exploratory charters, OWASP ASVS and performance verification, automation and flakiness policy, full regression, IEEE 1044 defect management, exit gate and Go/No-Go for beta). Use when the user types /alpha-testing or asks for alpha testing, pre-release test design, boundary-value, decision-table, state-transition or MC/DC test cases, or an alpha test summary report.
 
 ## When to Use
 - "alpha testing"

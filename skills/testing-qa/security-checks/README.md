@@ -5,7 +5,7 @@
 **Stage**: 5.5 — Security Checks
 
 ## Purpose
-Executes comprehensive security verification aligned to OWASP ASVS, Top 10, and API Security Top 10. Includes SAST, SCA, secrets scanning, dependency analysis, configuration review, and penetration testing coordination. Produces audit-ready security evidence.
+Performs and reports threat-model-driven security testing of a release candidate — automated SAST, DAST, IAST, SCA, SBOM and full-history secret scanning, fuzzing, OWASP Top Ten catalogue testing, API, authentication, client-side, business-logic, file-handling and infrastructure tests, independent penetration-test tracking, CVSS v4.0 rated findings, risk exposure and annualised loss expectancy, security regression suite and a Pass / Conditional Pass / Fail verdict. Use when the user types /security-checks or asks for a security assessment, vulnerability testing, penetration-test report, OWASP testing or security release gate.
 
 ## When to Use
 - "security audit"

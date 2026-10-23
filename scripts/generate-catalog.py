@@ -14,6 +14,11 @@ REPO_ROOT = Path(__file__).parent.parent
 SKILLS_DIR = REPO_ROOT / "skills"
 OUTPUT_FILE = REPO_ROOT / "SKILL_CATALOG.md"
 
+# Release date is kept deterministic so local and CI generation produce
+# identical output (the catalog-diff check in CI compares the committed file
+# against a fresh generation).
+RELEASE_DATE = "2026-10-23"
+
 CATEGORY_ORDER = [
     "analysis",
     "design",
@@ -69,7 +74,7 @@ def generate_catalog() -> str:
     lines = [
         "# Agentic Engineering Skills Catalog",
         "",
-        f"Generated on: {os.popen('date').read().strip()}",
+        f"Generated on: {RELEASE_DATE}",
         f"Total Skills: 33 across 6 categories",
         "",
         "---",

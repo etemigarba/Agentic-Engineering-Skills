@@ -5,7 +5,7 @@
 **Stage**: 1.6 — Risk Analysis and Threat Modelling
 
 ## Purpose
-Delivers a comprehensive, quantified threat model with STRIDE decomposition, DREAD risk rating, abuse/misuse cases, Data Protection Impact Assessment (DPIA), and third-party supply-chain risk assessment. Feeds Design-stage security architecture, test design, penetration testing scope, and compliance evidence. Every residual risk must be formally accepted by a named owner.
+Produces a system-specific, technology-specific Risk Analysis and Threat Modelling document (data-flow decomposition with trust boundaries, per-element STRIDE, quantified DREAD or CVSS-reconciled risk rating with ALE and control cost-benefit, abuse cases, DPIA, supply-chain risk, traceability and gate exit checklist). Use when the user types /risk-analysis-and-threat-modelling or asks for a threat model, STRIDE analysis, risk register, abuse cases, DPIA, supply-chain or dependency risk assessment.
 
 ## When to Use
 - "risk analysis"

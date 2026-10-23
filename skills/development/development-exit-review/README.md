@@ -5,7 +5,7 @@
 **Stage**: 3.6 — Development Exit Review
 
 ## Purpose
-Executes the quantified exit gate for the Development stage. Validates that all code is complete, tested, reviewed, secure, performant, and documented. Produces a go/no-go decision for the Deployment stage with a formal sign-off record.
+Conducts an independent, evidence-based Development Exit Review phase gate on the mainline build, rating three mandatory criteria (all acceptance criteria demonstrably met, zero mock data / stubbed services / inert controls on production paths, static, dependency and secret scans clean at the agreed severity threshold) and issuing a GO, CONDITIONAL GO or NO-GO with traceability matrix and remediation plan. Use when the user types /development-exit-review or asks for a development gate review, release readiness assessment, acceptance-criteria verification, or an audit of mocks, stubs and scan results before moving on.
 
 ## When to Use
 - "development exit review"

@@ -5,7 +5,7 @@
 **Stage**: 1.4 — Proposal and Technical Blueprint
 
 ## Purpose
-Creates a funded proposal with architecture blueprint, cost model, risk assessment, and implementation roadmap. The artefact that secures executive funding and authorises the Design stage.
+Produces a technology-specific Proposal and Technical Blueprint (solution vision and operating model, architecture-style decision record, build-buy-reuse-extend dispositions, weighted technology-selection criteria, three-instrument effort and cost estimation, delivery roadmap, five-year total cost of ownership). Use when the user types /proposal-and-technical-blueprint or asks for a technical proposal, architecture selection with an ADR, build vs buy analysis, effort estimate with function points and COCOMO, or a TCO and roadmap.
 
 ## When to Use
 - "proposal"

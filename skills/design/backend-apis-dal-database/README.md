@@ -5,7 +5,7 @@
 **Stage**: 2.4 — Backend APIs, Data Access Layer, and Database
 
 ## Purpose
-Designs the backend contract surface: API specifications (REST/gRPC/graph), data access layer patterns, database schema, migration strategy, and data integrity rules. Technology-agnostic with explicit contract definitions, versioning strategy, and security controls.
+Produces a technology-specific backend design artefact covering contract-first API design, authentication and authorisation, data access layer patterns, database design (conceptual to physical, normalisation, indexing, caching), migrations, data protection and auditability, with applied equations and a traceability table. Use when the user types /backend-apis-dal-database or asks for API design, a data access layer, database schema design, OAuth or access-control design, rate limiting, pagination or audit-trail design.
 
 ## When to Use
 - "API design"

@@ -5,7 +5,7 @@
 **Stage**: 5.0 — Testing and Quality Assurance
 
 ## Purpose
-Defines and executes the comprehensive test strategy: test pyramid, test data management, quality gates, defect lifecycle, and release criteria. Ensures testing is systematic, measurable, and aligned to risk.
+Produces a codebase-grounded, technology-specific Testing and Quality Assurance document governing five testing activities (A to E) through fifteen quality controls (QA vs QC, quality plan, GQM metrics, pipeline gates, maturity, independence, master test strategy per ISO/IEC/IEEE 29119, test levels, environments, test data, risk-based prioritisation, defect lifecycle, defect metrics, cost of quality, coverage and test summary). Use when the user types /testing-and-quality-assurance or asks for a test strategy, test plan, QA framework, quality gates, defect management process or a gap analysis of existing tests.
 
 ## When to Use
 - "test strategy"

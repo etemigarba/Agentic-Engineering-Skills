@@ -5,7 +5,7 @@
 **Stage**: 6.4 — Deployment Infrastructure and Configuration
 
 ## Purpose
-Provisions and configures the deployment infrastructure using Infrastructure as Code (IaC). Implements environment promotion (dev → staging → prod), secrets management, service discovery, load balancing, TLS termination, observability integration, and rollback automation.
+Designs the governed deployment platform for a full-stack application — infrastructure inventory and target topology, Infrastructure as Code architecture, drift detection and automated reconciliation, environment configuration, secrets and certificate lifecycle management, Policy as Code gating every plan, pipeline and release strategies, observability and disaster recovery runbooks, traceability, standards mapping and decision records. Use when the user types /deployment-infrastructure-and-configuration or asks for infrastructure as code design, drift detection, GitOps reconciliation, certificate lifecycle, policy as code or deployment platform architecture.
 
 ## When to Use
 - "deployment infrastructure"

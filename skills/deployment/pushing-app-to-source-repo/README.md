@@ -5,7 +5,7 @@
 **Stage**: 6.3 — Pushing the Application to the Source Repository
 
 ## Purpose
-Manages the Git workflow for releasing code: conventional commits, semantic versioning, signed commits/tags, release notes generation, branch protection, and PR automation. Ensures traceability from commit to deployment.
+Specifies source repository governance and the initial push of an application — protected mainline, required reviews and status checks, branching model decision record, signed commits and tags, layered secret scanning with leak-response runbook and history remediation, initial push readiness checklist, controls traceability matrix and RACI. Use when the user types /pushing-app-to-source-repo or asks to set up repository governance, branch protection, commit signing, secret scanning, a branching strategy decision, or the first push of an application to a repository.
 
 ## When to Use
 - "git workflow"

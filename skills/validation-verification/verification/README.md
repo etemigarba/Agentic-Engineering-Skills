@@ -5,7 +5,7 @@
 **Stage**: 4.2 — Verification
 
 ## Purpose
-Answers "Are we building it right?" Verifies that the implementation conforms to the design specifications, coding standards, and quality requirements. Includes code inspection, static analysis, test coverage verification, architecture conformance, and security verification.
+Performs independent software verification ("are we building the system right?") against the approved specification and design, covering a traceability audit, Fagan inspections and static analysis, unit and component contract verification, consumer-provider contract verification, standards conformance (coding, API, WCAG 2.2 AA, schemas, ASVS) and non-functional budget conformance, producing a Verification Report with defect register and verdict. Use when the user types /verification or asks for verification, a conformance audit of code against spec, a traceability audit, code inspections, or contract testing coverage.
 
 ## When to Use
 - "verification"

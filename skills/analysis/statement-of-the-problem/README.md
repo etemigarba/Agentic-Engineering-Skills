@@ -5,7 +5,7 @@
 **Stage**: 1.1 — Statement of the Problem
 
 ## Purpose
-Produces the opening analysis artefact — the Statement of the Problem — with quantified gap analysis, root-cause investigation (Five Whys, Ishikawa, Pareto), current-state baseline, impact quantification (financial, operational, reputational, regulatory), and explicit solution boundary. This artefact must survive an analysis exit review before design funding is released.
+Produces a quantified, technology-specific Statement of the Problem (ideation, problem framing, root-cause analysis, baseline, impact quantification, solution boundary) from an idea file. Use when the user types /statement-of-the-problem or asks to write a problem statement, define the problem before building, quantify a deficiency, run a Five Whys / Ishikawa / Pareto analysis, or set a solution boundary, even if they do not name the document.
 
 ## When to Use
 - "statement of the problem"

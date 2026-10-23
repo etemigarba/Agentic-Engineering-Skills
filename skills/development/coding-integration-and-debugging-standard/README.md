@@ -5,7 +5,7 @@
 **Stage**: 3.3 — Coding, Integration, and Debugging Standard
 
 ## Purpose
-Defines and enforces coding standards, integration patterns, and debugging workflows. Covers naming conventions, code organisation, error handling, logging, testing patterns, code review checklists, and systematic debugging procedures — all aligned to the project's technology choices and Design stage decisions.
+Produces a project-specific, technology-specific Coding, Integration and Debugging standard (clean-code rules, governed AI-assisted generation, complexity and Halstead control, TDD, incremental integration, debugging methodology and defect taxonomy, performance profiling, OWASP/ASVS secure coding, supply-chain security, code review policy, parallel-agent development) with enforceable gates. Use when the user types /coding-integration-and-debugging-standard or asks for coding standards, a secure development standard, code review policy, debugging and RCA procedure, or rules for AI coding assistants and parallel agents.
 
 ## When to Use
 - "coding standards"

@@ -5,7 +5,7 @@
 **Stage**: 6.1 — Building the Application from Source Code
 
 ## Purpose
-Produces reproducible, verified build artefacts from source code. Implements build pipeline with dependency resolution, compilation, packaging, artefact signing, SBOM generation, and provenance attestation. Ensures build integrity and supply-chain security.
+Builds an application from source as a reproducible, deterministic, signed and traceable release — baseline analysis of build tooling and non-determinism, tagged-commit builds with pinned and hashed dependencies and toolchain, immutable digest-addressed artefacts promoted rather than rebuilt, signing and provenance attestation, SBOM generation and scanning, hardened pipeline controls, executed build report and standards traceability. Use when the user types /building-app-from-source-code or asks for a reproducible build, release build, artefact signing, SBOM generation, build provenance or supply-chain integrity.
 
 ## When to Use
 - "build from source"

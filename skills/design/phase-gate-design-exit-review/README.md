@@ -5,7 +5,7 @@
 **Stage**: 2.7 — Phase-Gate Design Exit Review
 
 ## Purpose
-Executes the quantified exit gate for the Design stage. Validates that all design artefacts are complete, traceable, reviewed, and meet the numerical thresholds defined in the Design Principles. Produces a go/no-go decision for the Development stage with a formal sign-off record.
+Conducts an evidence-based, technology-specific Design Exit Review phase gate from the project documents, rating four exit criteria (requirements-to-design traceability, frozen API contracts, instrumented accessibility and performance budgets, current threat model) and issuing a GO, CONDITIONAL GO or NO-GO decision with an action register and sign-off block. Use when the user types /phase-gate-design-exit-review or asks for a design exit review, design gate check, readiness review before implementation or a go/no-go on design.
 
 ## When to Use
 - "design exit review"

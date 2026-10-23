@@ -5,7 +5,7 @@
 **Stage**: 1.5 — Requirements Specification
 
 ## Purpose
-Produces an IEEE 29148-compliant requirements specification with full traceability, acceptance criteria, and quantified non-functional requirements. The authoritative source for all downstream design, development, and verification activities.
+Produces a technology-specific, ISO/IEC/IEEE 29148-structured Requirements Specification baseline (stakeholders, elicitation programme, functional and quantified non-functional requirements, data and interface requirements, SRS, traceability matrix, prioritisation and baselining) from the analysis documents. Use when the user types /requirements-specification or asks to write requirements, an SRS, use cases, user stories, NFR thresholds, a traceability matrix or a requirements baseline.
 
 ## When to Use
 - "requirements specification"

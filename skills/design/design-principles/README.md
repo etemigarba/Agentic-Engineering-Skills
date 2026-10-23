@@ -5,7 +5,7 @@
 **Stage**: 2.1 — Design Principles and Constraints
 
 ## Purpose
-Authors the authoritative reference chapter for design governance: Separation of Concerns, SOLID, DRY/KISS/YAGNI, Coupling/Cohesion (measured), and Cloud-Native Tenets. Each principle includes formal apparatus (equations, metrics, thresholds), techniques, tool categories, failure catalogue, and standard mappings. Includes Six-Protocol prompt boxes for each principle family and quantified Design exit gate criteria.
+Produces a technology-specific Design Principles and Constraints reference covering separation of concerns, SOLID, DRY/KISS/YAGNI, measured coupling and cohesion, and cloud-native tenets, each with equations, thresholds, failure catalogue and a reusable prompt box, plus a constraints register and design exit criteria. Use when the user types /design-principles or asks for design principles, architecture doctrine, SOLID or coupling and cohesion thresholds, design constraints or a design standards reference.
 
 ## When to Use
 - "design principles"

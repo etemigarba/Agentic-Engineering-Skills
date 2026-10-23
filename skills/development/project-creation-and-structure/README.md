@@ -5,7 +5,7 @@
 **Stage**: 3.2 — Project Creation and Structure
 
 ## Purpose
-Scaffolds the repository with standardised directory layout, tooling configuration, coding conventions, CI/CD pipeline skeleton, and development environment setup. Establishes the foundation for consistent, reproducible development across the team.
+Produces a technology-specific Project Creation and Structure standard (hardened baseline, monorepo vs polyrepo decision with ADR, enforced module boundaries, build/lint/static-analysis harness, coverage-from-first-commit test harness, CI skeleton, health/readiness/liveness contracts, externalised configuration and secrets) from the project documents. Use when the user types /project-creation-and-structure or asks to set up a new project foundation, decide repository strategy, define project layout and module boundaries, or specify CI, health endpoints and secrets management before feature work.
 
 ## When to Use
 - "project setup"

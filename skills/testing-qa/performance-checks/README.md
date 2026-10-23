@@ -5,7 +5,7 @@
 **Stage**: 5.4 — Performance Checks
 
 ## Purpose
-Executes systematic performance testing: load, stress, soak, spike, and scalability testing. Measures latency, throughput, resource utilisation, and degradation patterns against defined SLAs. Identifies bottlenecks and provides optimisation evidence.
+Carries out audit-grade performance and resilience checks on a built system — twelve checks (load, stress, soak and spike profiles, baseline and breakpoint, p50/p95/p99 latency, Little's law throughput, scalability, capacity headroom, resource profiling and pool sizing, data-tier, frontend, chaos, disaster-recovery rehearsal, regression gate), a seventeen-row defect walkthrough and a Ready / Ready with Conditions / Not Ready verdict. Use when the user types /performance-checks or asks for performance testing, load or stress testing, latency percentiles, capacity or scalability verification, or a release performance report.
 
 ## When to Use
 - "performance testing"

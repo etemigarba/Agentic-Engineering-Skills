@@ -5,7 +5,7 @@
 **Stage**: 3.4.ii — Prototype
 
 ## Purpose
-Delivers a functional vertical slice with real persistence, real contracts, and seeded data. Implements the core domain logic, data access, and at least one complete user journey end-to-end. The exit test: a transaction executes through interface → logic → backend, persists, survives restart, and is retrievable.
+Builds a technology-specific interactive prototype (interface plus client-side logic on centralised, clearly marked placeholder data) that implements every documented workflow, state transition, validation rule and business rule, with a traceability matrix, business-rule demonstration catalogue, automated tests and exit-test results. Use when the user types /prototype or asks to build a prototype, a clickable front end with business rules on fake data, to demonstrate business rules to stakeholders, or to validate workflows before back-end work.
 
 ## When to Use
 - "prototype"

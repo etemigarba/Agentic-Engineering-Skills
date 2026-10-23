@@ -5,7 +5,7 @@
 **Stage**: 2.6 — Design Documentation and Review
 
 ## Purpose
-Produces the complete design documentation package: Architecture Decision Records (ADRs), detailed design specifications, review checklists, and traceability matrices. Ensures every requirement traces to at least one design element and every design decision is recorded with rationale.
+Produces a technology-specific design baseline document (IEEE 1016 Software Design Description, C4 views and deployment topology, UML artefacts, Architecture Decision Records, Design Review Board pack, STRIDE and LINDDUN threat-model refresh, three-year cost-model refresh) from the project documents. Use when the user types /design-documentation-and-review or asks for an SDD, C4 diagrams, UML diagrams, ADRs, a design review board pack, a threat-model refresh or a design cost model.
 
 ## When to Use
 - "design documentation"

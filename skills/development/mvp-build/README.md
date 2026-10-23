@@ -5,7 +5,7 @@
 **Stage**: 3.4.iii — MVP Build
 
 ## Purpose
-Builds the Minimum Viable Product: a genuinely working vertical slice of the product with functional interface, real domain logic, real backend contracts, and real durable persistence (provisional data acceptable). The golden path transaction must execute end-to-end, persist, survive restart, and be retrievable.
+Builds a technology-specific Minimum Viable Product vertical slice (real interface, real logic, real contracts, durable persistence, provisional seeded data) with security and performance controls, and proves it with a golden-path transaction that survives a restart. Use when the user types /mvp-build or asks to build an MVP, implement a working vertical slice, create real persistence with seed data, or prove an end-to-end transaction through interface, logic and backend.
 
 ## When to Use
 - "MVP"

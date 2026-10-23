@@ -5,7 +5,7 @@
 **Stage**: 3.5 — Continuous Integration
 
 ## Purpose
-Establishes and maintains the CI/CD pipeline with quality gates, automated testing, security scanning, and deployment preparation. Ensures every change is validated against the full quality bar before merge and provides fast feedback to developers.
+Designs and implements a technology-specific Continuous Integration capability (pipeline on every mainline commit, quality gates for coverage, complexity and zero critical vulnerabilities, artefact versioning, immutability and retention, trunk health monitoring and a broken-build policy) traced to the project documents and codebase. Use when the user types /continuous-integration or asks to set up CI, define quality gates, design a build pipeline, SBOM and signing, artefact retention, or a broken-build policy.
 
 ## When to Use
 - "CI/CD"
